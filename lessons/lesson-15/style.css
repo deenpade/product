@@ -1,0 +1,12 @@
+body {
+    background-image: url(./images/Graffiti1x1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    height: 700px;
+    padding: 100px;
+}
+.render_cat {
+    width: 500px;
+    height: 500px;
+}

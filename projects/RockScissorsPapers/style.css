@@ -1,0 +1,59 @@
+
+body{
+background-image: url(Images/rock-paper-scissor-ft-1.jpg);
+background-position-y: -180px;
+background-repeat: no-repeat;
+background-size: 1550px;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+margin-top: 50px;
+gap: 20px;
+}
+
+.btns {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+button{
+    background-color: rgb(237, 153, 88);
+    border-radius: 5px;
+    margin: 0 5px;
+    border: none;
+    color: rgb(255, 255, 255);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 550;
+    width: 100px;
+    height: 40px;
+
+    transition: 200ms;
+}
+
+button:hover {
+    width: 105px;
+    height: 42px;
+
+    cursor: pointer;
+    background-color: rgb(173, 98, 52);
+}
+
+button:active {
+    width: 100px;
+    height: 40px;
+
+    cursor: pointer;
+    background-color: rgb(92, 47, 26);
+}
+
+.title {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+
+.result {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
